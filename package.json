@@ -1,0 +1,23 @@
+{
+  "name": "mcp-gobierno-qroo",
+  "version": "1.0.0",
+  "description": "Servidor MCP para consultar trámites de gobierno normalizados en SQLite",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.0",
+    "openai": "^6.9.1",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7",
+    "zod": "^3.23.8"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
